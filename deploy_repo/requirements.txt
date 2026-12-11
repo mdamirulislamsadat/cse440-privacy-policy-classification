@@ -1,0 +1,6 @@
+fastapi==0.103.1
+uvicorn==0.23.2
+pydantic==2.3.0
+scikit-learn
+pandas
+# Add any deep learning libraries if your model requires them (e.g. torch, transformers)

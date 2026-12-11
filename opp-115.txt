@@ -1,0 +1,29 @@
+opp-115
+in documentation folder in opp-115 folder of the dataset there is a policies file where all the policy uid and policy link and data collection and update time
+multiple file exist in the documentation folder with the same thing
+
+and there is a policy selection approach where multiple steps mentioned regarding that and there is a website file where different catagories regarding the policies are mentioned like region society art etc
+
+and there is another file telling that which policies are included or not included in the 115 along with alexa rank and multiple stuffs 
+
+another file which contains only the list of policies 115 covered
+
+found another folder in the documentation named errant span indexes which contains stuff like some kind of an id along with another column with a number_catagory in this type for example 0_data_collection_type something like this not exactly this you figure it out 
+
+found an very important folder in opp-115 named sanitized_policies where all the policies in html source files 
+
+found another folder in opp-155 named pretty_print_uniquified  where am note sure there are different types of csv files containing some kind of type along side with another column where a list of tuples containing numbers not sure what it is, is there
+
+another folder found with the name of pretty_print which contains multiple column of something am not sure what there is a column with am guessing a comment on the policy something like that 
+
+another important folder found named original_policies which contains actual policy pages of the site
+
+another important folder named annotations is found which has multiple csv files containing multiple column of information like id category another id etc along with policy category of the texts and so on
+
+there is another folder named consolidation where is multiple folder with different name like overlap similarity something is there which contains csv files like annotation but am not sure what does it mean though 
+
+found another folder named .idea but am not really sure what does it even mean where what does it have and what's the work of it
+
+now this is our project name "1: Privacy Practice Category Classification from Privacy Policy Clauses Using NLP  (Develop a multi-class NLP system that classifies English privacy-policyclauses into categories such as first-party data collection, third-party data sharing, user choice, data security, user access/deletion and data retention.)" 
+
+you have the project guideline and the zip folder itself containing all the thing all you have to do first is to provide a pdf containing the explanation of each folder properly as what I have tried to do including if it will help us in this project in anyway along with the project guideline will provide 4 ipynb notebooks as all you the things we need for the project has to come from those if possible to implement exactly how the in the ipynb files if not then should be very similar therefore you have to also include initial or if you want you can add the whole step to complete the project in the same pdf too but thats not the problem the main thing for now is that you have to create one csv file which will contain our main dataset needed for this project you can use the whole opp-115 to create the csv file but you have to provide a separate file file where all the data pre processing or the creation of that csv file i mean what you did the script or the code will be there where it brings me to another part where i have to push all this in the git hub such it can be deploy on vercel or something like that you will see that in the project guideline bonus part as we are trying to do aim for that bonus so you have to provide it like that so that we can push it to the repository and directly use that repository for deployement and also you have to consider the bonus marks steps as we have to do everything extra also a novelty work in this project which has not been done should be there so all this you have to include in the steps of the project clearly so that we know what we are doing we may need to use multiple stuff from the ipynb file and why i said if possible to implement exactly like that as for the viva in viva we have to explain everything top to bottom therefore i need it to be done like and if needed you can create multiple folders and files for everything so that we can easily do and understand all the stuff you can have a separate folder where only the GitHub push files will be there like if we want to push the whole folder which we will do manually you dont have to think about that we can do it also another folder explaining how to deploy it another with all the documentation of what  and paper like stuff for it another for novelty work etc everything like you can do
